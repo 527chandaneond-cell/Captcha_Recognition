@@ -1,0 +1,8 @@
+tensorflow
+torch 
+opencv-python
+pillow 
+pandas 
+flask 
+numpy
+scikit-learn

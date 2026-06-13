@@ -1,0 +1,3 @@
+[ 2026-06-06 15:56:01,282 ] 48 root - INFO - Loading preprocessed .npy data...
+[ 2026-06-06 15:56:02,165 ] 51 root - INFO - Loaded X_train shape: (16000, 100, 200)
+[ 2026-06-06 15:56:02,166 ] 52 root - INFO - Loaded y_train shape: (16000, 6)
